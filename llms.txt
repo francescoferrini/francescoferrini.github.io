@@ -24,8 +24,8 @@ The most important topics associated with Francesco Ferrini are Graph Neural Net
 
 ## Selected publications
 
-- [When Missingness Follows the Graph: Beyond Feature Propagation for Missing Features](https://arxiv.org/abs/2610.18113) — ICLR 2027. Chialà, Ferrini, Longa, Lepri, Bianchi, Jaeger, Lachi.
-- [Rethinking Epistemic Uncertainty in Node Classification through Information Growth](https://arxiv.org/abs/2610.03418) — ICLR 2027. Meneghini, Ferrini, Lepri, Passerini, Lachi.
+- [When Missingness Follows the Graph: Beyond Feature Propagation for Missing Features](https://openreview.net/forum?id=ZMpCn74Dhd) — ICLR 2027. Chialà, Ferrini, Longa, Lepri, Bianchi, Jaeger, Lachi.
+- [Rethinking Epistemic Uncertainty in Node Classification through Information Growth](https://openreview.net/forum?id=a2xndh7TnE) — ICLR 2027. Meneghini, Ferrini, Lepri, Passerini, Lachi.
 - [GNNs Meet Sequence Models Along the Shortest-Path: an Expressive Method for Link Prediction](https://arxiv.org/abs/2507.07138) — NeurIPS 2026. Ferrini, Lachi, Longa, Lepri, Passerini.
 - [Overcoming Shortcut Learning in Graph Neural Networks through Active Explanation Guidance](https://arxiv.org/abs/2608.14121) — ECML PKDD 2026 Workshop. Younesian, Azzolin, Longa, Ferrini, De Luca, Teso.
 - [On the Global and Local Calibration of Graph Neural Networks](https://openreview.net/forum?id=FHsEi0qz7t) — AISTATS 2026 Workshop on Calibration for Modern AI. Ferrini, Lachi, Longa, Barbera, Pugnana, Passerini, Jaeger.

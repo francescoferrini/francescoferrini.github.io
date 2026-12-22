@@ -9,8 +9,9 @@
   abstract={Graph Neural Networks (GNNs) commonly assume that node features are fully observed, despite missing features being pervasive in real-world applications. By leveraging the dependence between node features and graph structure, existing graph-specific methods handle missingness by propagating observed feature values along graph edges. However, these methods have mainly been evaluated in overly optimistic settings, where feature entries are removed independently and uniformly across the graph. This overlooks realistic scenarios in which missingness propagates among connected nodes, as can occur during localized sensing failures in sensor networks. We formalize this complementary notion as graph-structured mask dependence, where the joint distribution of missingness indicators is shaped by the graph, and introduce a controlled mechanism that instantiates this setting. We study propagation-based methods theoretically and empirically in this setting, showing that their effectiveness changes substantially compared with the uniformly random regime. Motivated by this limitation, we propose PEMix, designed to remain effective under challenging graph-structured missingness. Rather than propagating observed values, PEMix uses global structural representations to condition a probabilistic model of incomplete node features before message passing. Experiments under controlled graph-structured missingness and naturally occurring missingness show that PEMix remains robust across complex missingness regimes, with particularly strong performance as missingness becomes severe.},
   booktitle={International Conference on Learning Representations (ICLR)},
   year={2027},
-  url={https://arxiv.org/abs/2610.18113},
-  html={https://arxiv.org/abs/2610.18113},
+  url={https://openreview.net/forum?id=ZMpCn74Dhd},
+  html={https://openreview.net/forum?id=ZMpCn74Dhd},
+  pdf={https://openreview.net/pdf?id=ZMpCn74Dhd},
   arxiv={2610.18113},
   selected={true},
   keywords={Graph Neural Networks, missing features, graph-structured missingness, feature propagation, positional encodings, robustness}
@@ -24,8 +25,9 @@
   abstract={Epistemic uncertainty should decrease as additional information about the data-generating process (DGP) becomes available to the predictor. Yet, existing graph evidential deep learning (EDL) methods for node classification typically construct epistemic uncertainty from graph-specific properties and evaluate it on downstream tasks such as out-of-distribution detection, which do not test its reducibility as information about the DGP increases. To make reducibility directly testable, we introduce a statistical framework for studying epistemic uncertainty under information growth. Our framework specifies an information-growth experimental protocol and a consistency criterion for epistemic predictors, while using projective graph DGPs to ensure that growing graphs, which in general need not provide increasing information about the same DGP, constitute coherent observations of the same underlying process. We show that EDL methods do not explicitly estimate data uncertainty arising from a single finite graph observation and instead regulate epistemic uncertainty through model hyperparameters, precluding consistency, as corroborated by controlled information-growth experiments. As an alternative, we propose graph bootstrap ensembles, capturing both data and procedural uncertainty through graph resampling and randomized training. Under the same experimental protocol, these ensembles exhibit epistemic uncertainty reduction beyond standard deep ensembles. These findings support bootstrap ensembles as candidate consistent epistemic predictors under information growth.},
   booktitle={International Conference on Learning Representations (ICLR)},
   year={2027},
-  url={https://arxiv.org/abs/2610.03418},
-  html={https://arxiv.org/abs/2610.03418},
+  url={https://openreview.net/forum?id=a2xndh7TnE},
+  html={https://openreview.net/forum?id=a2xndh7TnE},
+  pdf={https://openreview.net/pdf?id=a2xndh7TnE},
   arxiv={2610.03418},
   selected={true},
   keywords={Graph Neural Networks, epistemic uncertainty, uncertainty quantification, evidential deep learning, bootstrap ensembles, node classification}
